@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+
+*.m4a
+*.mp3
+*.mp4
+*.mpeg
+*.mpga
+*.wav
+*.webm
+*.flac
+*.oga
+*.ogg
+
+Audio Transcriptions.docx
+transcription_manifest.json
+*.docx
+*.tmp
+docx_render_test/
